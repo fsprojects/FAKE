@@ -146,7 +146,7 @@ have to learn programming in F#. In fact the FAKE syntax is hopefully very easy 
 There are various ways to install FAKE:
 
 1. Install FAKE as a local `dotnet tool` (easiest, but
-   needs [<ins>.NET Core SDK Version 3 or newer</ins>](https://dotnet.microsoft.com/download)): First you need to create
+   needs [<ins>.NET SDK Version 6.0 or newer</ins>](https://dotnet.microsoft.com/download)): First you need to create
    a [<ins>tool manifest</ins>](https://medium.com/@bilalfazlani/net-core-local-tools-are-here-fe9ac2464481), which
    should be committed to your repository:
    ```shell
